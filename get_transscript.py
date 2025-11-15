@@ -2,13 +2,14 @@
 import time
 from pathlib import Path
 from urllib.parse import urlparse
-
+from dotenv import load_dotenv
 from supadata import Supadata, SupadataError
+import os
 
+load_dotenv()
 # Initialize the client
 supadata = Supadata(
-    api_key='sd_87a9ae8ae4c4b1631c9a6b06cc83ad30'
-)
+    api_key=os.get_getenv("SAPADATA_API_KEY"))
 
 # Create output directory for transcripts
 output_dir = Path('transcripts')

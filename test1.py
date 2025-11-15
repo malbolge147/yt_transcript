@@ -1,14 +1,17 @@
 #!/data/data/com.termux/files/usr/bin/env python3
-from supadata import Supadata
+
+from supadata import Supadata, SupadataError
 import os
-try:
-    API_KEY=os.environ(SUPADATA_API_KEY)
-except:
-    with open(".env","r",encoding="utf-8") as f:
-        API_KEY=f.read().strip()
-# Initialize the client
-supadata = Supadata(api_key=API_KEY)
-    'sd_87a9ae8ae4c4b1631c9a6b06cc83ad30'
+from pathlib import Path
+from urllib.parse import urlparse
+import time
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
+
+# Initialize the client with API key from environment
+supadata = Supadata(api_key=os.getenv("SUPADATA_API_KEY"))
 
 
 # Get transcript from any supported platform (YouTube, TikTok, Instagram, X (Twitter), file URLs)

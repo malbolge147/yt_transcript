@@ -3,7 +3,7 @@
 *.env
 .env.local
 .env.*.local
-
+*~
 # API key files
 config.ini
 secrets.json
