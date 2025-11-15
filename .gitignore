@@ -1,0 +1,36 @@
+# API Keys and sensitive data
+.env
+*.env
+.env.local
+.env.*.local
+
+# API key files
+config.ini
+secrets.json
+credentials.json
+links2.txt
+links3.txt
+# Output directories
+transcripts/
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
